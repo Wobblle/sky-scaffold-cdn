@@ -1,0 +1,543 @@
+{
+  "tokens": [
+    {
+      "token_id": "token_threaten",
+      "name": "Token",
+      "category": "Persuasion"
+    },
+    {
+      "token_id": "token_flattery",
+      "name": "Flattery",
+      "category": "Social"
+    },
+    {
+      "token_id": "token_question",
+      "name": "Question",
+      "category": "Social"
+    },
+    {
+      "token_id": "token_price",
+      "name": "Price",
+      "category": "Trade"
+    },
+    {
+      "token_id": "token_resource",
+      "name": "Resource",
+      "category": "Trade"
+    }
+  ],
+  "resources": [
+    {
+      "path": "res://data/Resources/Alloy.tres",
+      "name": "Alloy"
+    },
+    {
+      "path": "res://data/Resources/Ammo_E1_Battery.tres",
+      "name": "Batteries"
+    },
+    {
+      "path": "res://data/Resources/Ammo_E2_Capacitor.tres",
+      "name": "Capacitors"
+    },
+    {
+      "path": "res://data/Resources/Ammo_E3_Cell.tres",
+      "name": "Cells"
+    },
+    {
+      "path": "res://data/Resources/Ammo_E4_Core.tres",
+      "name": "Cores"
+    },
+    {
+      "path": "res://data/Resources/Ammo_E5_Singularity.tres",
+      "name": "Singularity Charges"
+    },
+    {
+      "path": "res://data/Resources/Ammo_K1_9mm.tres",
+      "name": "9mm Rounds"
+    },
+    {
+      "path": "res://data/Resources/Ammo_K2_50cal.tres",
+      "name": "50cal Rounds"
+    },
+    {
+      "path": "res://data/Resources/Ammo_K3_20mm.tres",
+      "name": "20mm Shells"
+    },
+    {
+      "path": "res://data/Resources/Ammo_K4_105mm.tres",
+      "name": "105mm Shells"
+    },
+    {
+      "path": "res://data/Resources/Ammo_K5_RailSlug.tres",
+      "name": "Rail Slugs"
+    },
+    {
+      "path": "res://data/Resources/Ammo_X1_Grenade.tres",
+      "name": "Grenades"
+    },
+    {
+      "path": "res://data/Resources/Ammo_X2_Mortar.tres",
+      "name": "Mortar Shells"
+    },
+    {
+      "path": "res://data/Resources/Ammo_X3_Rocket.tres",
+      "name": "Rockets"
+    },
+    {
+      "path": "res://data/Resources/Ammo_X4_Missile.tres",
+      "name": "Missiles"
+    },
+    {
+      "path": "res://data/Resources/Ammo_X5_NukeShell.tres",
+      "name": "Nuke Shells"
+    },
+    {
+      "path": "res://data/Resources/Atmosphere.tres",
+      "name": "Atmosphere"
+    },
+    {
+      "path": "res://data/Resources/AutomiNodes.tres",
+      "name": "AutomiNodes"
+    },
+    {
+      "path": "res://data/Resources/Carbon.tres",
+      "name": "Carbon"
+    },
+    {
+      "path": "res://data/Resources/Cobalt.tres",
+      "name": "Cobalt"
+    },
+    {
+      "path": "res://data/Resources/Coils.tres",
+      "name": "Coils"
+    },
+    {
+      "path": "res://data/Resources/Copper.tres",
+      "name": "Copper"
+    },
+    {
+      "path": "res://data/Resources/CopperWire.tres",
+      "name": "Copper Wire"
+    },
+    {
+      "path": "res://data/Resources/ElectronicCircuit.tres",
+      "name": "Circuit"
+    },
+    {
+      "path": "res://data/Resources/FuelBase_Acid.tres",
+      "name": "Industrial Acid"
+    },
+    {
+      "path": "res://data/Resources/FuelBase_Ammonia.tres",
+      "name": "Ammonia"
+    },
+    {
+      "path": "res://data/Resources/FuelBase_Biomass.tres",
+      "name": "Biomass"
+    },
+    {
+      "path": "res://data/Resources/FuelBase_Brine.tres",
+      "name": "Brine"
+    },
+    {
+      "path": "res://data/Resources/FuelBase_CrudeOil.tres",
+      "name": "Crude Oil"
+    },
+    {
+      "path": "res://data/Resources/FuelBase_Ethanol.tres",
+      "name": "Ethanol"
+    },
+    {
+      "path": "res://data/Resources/FuelBase_HeavyWater.tres",
+      "name": "Heavy Water"
+    },
+    {
+      "path": "res://data/Resources/FuelBase_Hydrogen.tres",
+      "name": "Hydrogen"
+    },
+    {
+      "path": "res://data/Resources/FuelBase_IonSolvent.tres",
+      "name": "Ion Solvent"
+    },
+    {
+      "path": "res://data/Resources/FuelBase_Methane.tres",
+      "name": "Methane"
+    },
+    {
+      "path": "res://data/Resources/FuelBase_Nitrogen.tres",
+      "name": "Nitrogen"
+    },
+    {
+      "path": "res://data/Resources/FuelBase_Oxygen.tres",
+      "name": "Oxygen"
+    },
+    {
+      "path": "res://data/Resources/FuelBase_PlasmaGel.tres",
+      "name": "Plasma Gel"
+    },
+    {
+      "path": "res://data/Resources/FuelBase_PolymerFeedstock.tres",
+      "name": "Polymer Feedstock"
+    },
+    {
+      "path": "res://data/Resources/FuelBase_PropellantGel.tres",
+      "name": "Propellant Gel"
+    },
+    {
+      "path": "res://data/Resources/FuelBase_RareCatalyst.tres",
+      "name": "Rare Catalyst"
+    },
+    {
+      "path": "res://data/Resources/FuelBase_Resin.tres",
+      "name": "Resin"
+    },
+    {
+      "path": "res://data/Resources/FuelBase_Saltpeter.tres",
+      "name": "Saltpeter"
+    },
+    {
+      "path": "res://data/Resources/FuelBase_Silicates.tres",
+      "name": "Silicates"
+    },
+    {
+      "path": "res://data/Resources/FuelBase_Sulfur.tres",
+      "name": "Sulfur"
+    },
+    {
+      "path": "res://data/Resources/FuelBase_Tar.tres",
+      "name": "Tar"
+    },
+    {
+      "path": "res://data/Resources/Fuel_A.tres",
+      "name": "Fuel A"
+    },
+    {
+      "path": "res://data/Resources/Fuel_B.tres",
+      "name": "Fuel B"
+    },
+    {
+      "path": "res://data/Resources/Fuel_C.tres",
+      "name": "Fuel C"
+    },
+    {
+      "path": "res://data/Resources/GCurrency.tres",
+      "name": "G"
+    },
+    {
+      "path": "res://data/Resources/Minerals.tres",
+      "name": "Minerals"
+    },
+    {
+      "path": "res://data/Resources/MiningUnits.tres",
+      "name": "Mining Units"
+    },
+    {
+      "path": "res://data/Resources/PlasticDisk.tres",
+      "name": "Plastic Disk"
+    },
+    {
+      "path": "res://data/Resources/Pollution.tres",
+      "name": "Pollution"
+    },
+    {
+      "path": "res://data/Resources/Power.tres",
+      "name": "Power"
+    },
+    {
+      "path": "res://data/Resources/Rubber.tres",
+      "name": "Rubber"
+    },
+    {
+      "path": "res://data/Resources/RustyBolts.tres",
+      "name": "Rusty Bolts"
+    },
+    {
+      "path": "res://data/Resources/Scrap.tres",
+      "name": "Scrap"
+    },
+    {
+      "path": "res://data/Resources/SheetMetal.tres",
+      "name": "Sheet Metal"
+    },
+    {
+      "path": "res://data/Resources/Silicon.tres",
+      "name": "Silicon"
+    },
+    {
+      "path": "res://data/Resources/Steel.tres",
+      "name": "Steel"
+    }
+  ],
+  "items": [
+    {
+      "path": "res://data/Items/Artifacts/ancient_chip.tres",
+      "name": "Ancient Chip",
+      "token_id": "item_ancient chip"
+    },
+    {
+      "path": "res://data/Items/Artifacts/auricmedallion.tres",
+      "name": "Auric Medallion",
+      "token_id": "item_auric medallion"
+    },
+    {
+      "path": "res://data/Items/Artifacts/glyphprism.tres",
+      "name": "Glyph Prism",
+      "token_id": "item_glyph prism"
+    },
+    {
+      "path": "res://data/Items/Artifacts/handsignedtreaty.tres",
+      "name": "Hand-Signed Treaty",
+      "token_id": "item_hand-signed treaty"
+    },
+    {
+      "path": "res://data/Items/Artifacts/handthrowncup.tres",
+      "name": "Hand-Thrown Cup",
+      "token_id": "item_hand-thrown cup"
+    },
+    {
+      "path": "res://data/Items/Artifacts/latticecoin.tres",
+      "name": "Lattice Coin",
+      "token_id": "item_lattice coin"
+    },
+    {
+      "path": "res://data/Items/Artifacts/meteoriteleaf.tres",
+      "name": "Meteorite Leaf",
+      "token_id": "item_meteorite leaf"
+    },
+    {
+      "path": "res://data/Items/Artifacts/orbitalcompass.tres",
+      "name": "Orbital Compass",
+      "token_id": "item_orbital compass"
+    },
+    {
+      "path": "res://data/Items/Artifacts/ossifiedseed.tres",
+      "name": "Ossified Seed",
+      "token_id": "item_ossified seed"
+    },
+    {
+      "path": "res://data/Items/Artifacts/psionicfilament.tres",
+      "name": "Psionic Filament",
+      "token_id": "item_psionic filament"
+    },
+    {
+      "path": "res://data/Items/Artifacts/resonantmatrix.tres",
+      "name": "Resonant Matrix",
+      "token_id": "item_resonant matrix"
+    },
+    {
+      "path": "res://data/Items/Artifacts/saffrongeode.tres",
+      "name": "Saffron Geode",
+      "token_id": "item_saffron geode"
+    },
+    {
+      "path": "res://data/Items/Artifacts/settlersjournal.tres",
+      "name": "Settler\u0027s Journal",
+      "token_id": "item_settler\u0027s journal"
+    },
+    {
+      "path": "res://data/Items/Artifacts/shardofhymns.tres",
+      "name": "Shard of Hymns",
+      "token_id": "item_shard of hymns"
+    },
+    {
+      "path": "res://data/Items/Artifacts/voidopal.tres",
+      "name": "Void Opal",
+      "token_id": "item_void opal"
+    },
+    {
+      "path": "res://data/Items/Artifacts/xenoreliquary.tres",
+      "name": "Xeno Reliquary",
+      "token_id": "item_xeno reliquary"
+    },
+    {
+      "path": "res://data/Items/Components/batterycell.tres",
+      "name": "Battery Cell",
+      "token_id": "item_battery cell"
+    },
+    {
+      "path": "res://data/Items/Components/burntcoil.tres",
+      "name": "Burnt Coil",
+      "token_id": "item_burnt coil"
+    },
+    {
+      "path": "res://data/Items/Components/carbonweave.tres",
+      "name": "Carbon Weave",
+      "token_id": "item_carbon weave"
+    },
+    {
+      "path": "res://data/Items/Components/catalyst common.tres",
+      "name": "Common Catalyst",
+      "token_id": "item_catalyst common"
+    },
+    {
+      "path": "res://data/Items/Components/catalyst legendary.tres",
+      "name": "Legendary Catalyst",
+      "token_id": "item_catalyst legendary"
+    },
+    {
+      "path": "res://data/Items/Components/catalyst rare.tres",
+      "name": "Rare Catalyst",
+      "token_id": "item_catalyst rare"
+    },
+    {
+      "path": "res://data/Items/Components/catalyst uncommon.tres",
+      "name": "Uncommon Catalyst",
+      "token_id": "item_catalyst uncommon"
+    },
+    {
+      "path": "res://data/Items/Components/ceramicplate.tres",
+      "name": "Ceramic Plate",
+      "token_id": "item_ceramic plate"
+    },
+    {
+      "path": "res://data/Items/Components/ceramicshard.tres",
+      "name": "Ceramic Shard",
+      "token_id": "item_ceramic shard"
+    },
+    {
+      "path": "res://data/Items/Components/circuitscrap.tres",
+      "name": "Circuit Scrap",
+      "token_id": "item_circuit scrap"
+    },
+    {
+      "path": "res://data/Items/Components/compositeshell.tres",
+      "name": "Composite Shell",
+      "token_id": "item_composite shell"
+    },
+    {
+      "path": "res://data/Items/Components/datatape.tres",
+      "name": "Data Tape",
+      "token_id": "item_data tape"
+    },
+    {
+      "path": "res://data/Items/Components/data_shard.tres",
+      "name": "Data Shard",
+      "token_id": "item_data shard"
+    },
+    {
+      "path": "res://data/Items/Components/functionalcoil.tres",
+      "name": "Functional Coil",
+      "token_id": "item_functional coil"
+    },
+    {
+      "path": "res://data/Items/Components/glassfragment.tres",
+      "name": "Glass Fragment",
+      "token_id": "item_glass fragment"
+    },
+    {
+      "path": "res://data/Items/Components/hydraulicseal.tres",
+      "name": "Hydraulic Seal",
+      "token_id": "item_hydraulic seal"
+    },
+    {
+      "path": "res://data/Items/Components/metalscrap.tres",
+      "name": "Scrap Metal",
+      "token_id": "item_metal scrap"
+    },
+    {
+      "path": "res://data/Items/Components/opticassembly.tres",
+      "name": "Optic Assembly",
+      "token_id": "item_optic assembly"
+    },
+    {
+      "path": "res://data/Items/Components/plasmafuse.tres",
+      "name": "Plasma Fuse",
+      "token_id": "item_plasma fuse"
+    },
+    {
+      "path": "res://data/Items/Components/polymerplate.tres",
+      "name": "Polymer Plate",
+      "token_id": "item_polymer plate"
+    },
+    {
+      "path": "res://data/Items/Components/polymerscrap.tres",
+      "name": "Polymer Scrap",
+      "token_id": "item_polymer scrap"
+    },
+    {
+      "path": "res://data/Items/Components/refinedmetal.tres",
+      "name": "Refined Metal",
+      "token_id": "item_refined metal"
+    },
+    {
+      "path": "res://data/Items/Components/rewoundwire.tres",
+      "name": "Rewound Wire",
+      "token_id": "item_rewound wire"
+    },
+    {
+      "path": "res://data/Items/Components/rustedfastener.tres",
+      "name": "Rusted Fastener",
+      "token_id": "item_rusted fastener"
+    },
+    {
+      "path": "res://data/Items/Components/salvagedcircuit.tres",
+      "name": "Salvaged Circuit",
+      "token_id": "item_salvaged circuit"
+    },
+    {
+      "path": "res://data/Items/Components/stabilizedcasing.tres",
+      "name": "Stabilized Casing",
+      "token_id": "item_stabilized casing"
+    },
+    {
+      "path": "res://data/Items/Components/surveymodule.tres",
+      "name": "Survey Module",
+      "token_id": "item_survey module"
+    },
+    {
+      "path": "res://data/Items/Components/temperedglass.tres",
+      "name": "Tempered Glass",
+      "token_id": "item_tempered glass"
+    },
+    {
+      "path": "res://data/Items/Components/wirecoil.tres",
+      "name": "Wire Coil",
+      "token_id": "item_wire coil"
+    },
+    {
+      "path": "res://data/Items/Consumables/med_patch_basic.tres",
+      "name": "Med Patch",
+      "token_id": "item_med patch"
+    },
+    {
+      "path": "res://data/Items/Consumables/pizza.tres",
+      "name": "Pizza",
+      "token_id": "item_pizza"
+    },
+    {
+      "path": "res://data/Items/Consumables/sandwich.tres",
+      "name": "Sandwich",
+      "token_id": "item_sandwich"
+    },
+    {
+      "path": "res://data/Items/Consumables/soda.tres",
+      "name": "Soda",
+      "token_id": "item_soda"
+    },
+    {
+      "path": "res://data/Items/Consumables/water.tres",
+      "name": "Water",
+      "token_id": "item_water"
+    },
+    {
+      "path": "res://data/Items/Modifications/stability_patch_mod.tres",
+      "name": "Stability Patch",
+      "token_id": "item_stability patch"
+    },
+    {
+      "path": "res://data/Items/Tools/artisanrelay.tres",
+      "name": "Artisan Relay",
+      "token_id": "item_artisan relay"
+    },
+    {
+      "path": "res://data/Items/Tools/carvedsignalwhistle.tres",
+      "name": "Carved Signal Whistle",
+      "token_id": "item_carved signal whistle"
+    },
+    {
+      "path": "res://data/Items/Tools/wrench.tres",
+      "name": "Wrench",
+      "token_id": "item_basic wrench"
+    }
+  ]
+}
